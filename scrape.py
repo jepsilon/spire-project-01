@@ -1,0 +1,1 @@
+import requests\n# Stub for scraping\n def scrape_reddit(): return ["trend1", "trend2"]

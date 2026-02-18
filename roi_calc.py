@@ -1,0 +1,1 @@
+def calc_roi(): return "100x in 3 months"

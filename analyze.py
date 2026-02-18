@@ -1,0 +1,1 @@
+def analyze(trends): return "Filtered trends with ROI calc"

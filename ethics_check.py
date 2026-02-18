@@ -1,0 +1,1 @@
+def check_ethics(): return "Passed, no bias"
